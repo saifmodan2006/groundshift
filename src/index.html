@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'none'; form-action 'none'; base-uri 'none'; object-src 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>GroundShift | Private shift handoff</title>
+<link rel="icon" href="./icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="./styles.css">
+</head><body>
+<main class="shell">
+<header class="header"><div class="brand"><img src="./icon.svg" width="34" height="34" alt=""><strong>GroundShift</strong></div><a class="quiet" href="./sample.html" rel="noreferrer">Fictional hybrid lab ↗</a></header>
+<section class="hero">
+  <p class="kicker">SHIFT NOTES <span>●</span> PRIVATE DESK</p>
+  <h1>Hand over the shift.<br><em>Keep the notes.</em></h1>
+  <p>Sort brief maintenance notes into a handoff you can review. Your typed notes never use cloud inference.</p>
+</section>
+<section class="card" aria-labelledby="input-title">
+  <div class="band"><h2 id="input-title">1. Write your notes</h2><button id="use-example" type="button">Use fictional notes</button></div>
+  <label for="notes">One note per line</label><textarea id="notes" rows="7" maxlength="3200" autocomplete="off" autocorrect="off" spellcheck="false" placeholder="e.g. Returned the spare clips to the props shelf."></textarea>
+  <div class="band meta"><span>16 lines max · No autosave</span><span id="count">0 / 3200</span></div>
+  <div class="buttons"><button id="generate" type="button" class="primary">Propose on this device</button><button id="manual" type="button">Manual worksheet</button><button id="clear" type="button">Clear notes</button></div>
+  <p class="status" id="status" role="status"></p>
+</section>
+<section class="card" id="output" aria-labelledby="output-heading" hidden>
+  <div class="band"><h2 id="output-heading" tabindex="-1">2. Verify the handoff</h2><span id="source" class="pill"></span></div>
+  <p>Original wording is preserved. Review each category. This is not a safety check or authorization to act.</p>
+  <ol id="rows" class="rows"></ol>
+  <label class="consent"><input type="checkbox" id="approved"> I reviewed the categories against the original notes.</label>
+  <button class="primary" id="export" type="button" disabled>Download reviewed text</button>
+</section>
+<footer>Nothing posts or sends automatically. This prototype is not for emergency or safety-critical decisions.</footer>
+</main>
+<script type="module" src="./private.js"></script>
+</body></html>

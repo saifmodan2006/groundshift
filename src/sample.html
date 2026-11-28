@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' https://www.google.com/recaptcha/ https://www.gstatic.com/recaptcha/; style-src 'self'; img-src 'self' data: https://www.gstatic.com/recaptcha/; frame-src https://www.google.com/recaptcha/ https://recaptcha.google.com/recaptcha/; connect-src https://firebaseappcheck.googleapis.com https://content-firebaseappcheck.googleapis.com https://firebasevertexai.googleapis.com https://firebaseailogic.googleapis.com https://www.google.com/recaptcha/; form-action 'none'; base-uri 'none'; object-src 'none'">
+<meta name="referrer" content="strict-origin">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>GroundShift | Fictional hybrid lab</title>
+<link rel="icon" href="./icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="./styles.css">
+</head><body>
+<main class="shell">
+<header class="header"><div class="brand"><img src="./icon.svg" width="34" height="34" alt=""><strong>GroundShift</strong></div><a class="quiet" href="./" rel="noreferrer">Back to private desk ↗</a></header>
+<section class="hero lab">
+  <p class="kicker">SHIFT NOTES <span>●</span> FICTIONAL LAB</p>
+  <h1>Test the fallback.<br><em>Not your notes.</em></h1>
+  <p>This separate page can send only the fictional script shown below. It has no text entry and does not load your private notes.</p>
+</section>
+<section class="card">
+  <div class="band"><h2>Sample payload</h2><span class="pill">FIXED FICTIONAL DATA</span></div>
+  <pre id="sample-notes"></pre>
+  <label class="consent"><input type="checkbox" id="consent"> Allow Firebase to process these fictional notes in the cloud if needed.</label>
+  <div class="buttons"><button id="generate" type="button" class="primary" disabled>Try hybrid inference</button><button id="manual" type="button">Load preset (no AI)</button></div>
+  <p class="status" id="status" role="status"></p>
+</section>
+<section class="card" id="output" aria-labelledby="output-heading" hidden>
+  <div class="band"><h2 id="output-heading" tabindex="-1">Verify the sample handoff</h2><span id="source" class="pill"></span></div>
+  <ol id="rows" class="rows"></ol>
+  <label class="consent"><input type="checkbox" id="approved"> I reviewed the categories against the original notes.</label>
+  <button class="primary" id="export" type="button" disabled>Download reviewed text</button>
+</section>
+<footer>No automatic posts. App Check may contact Google only when the configured fictional hybrid path is invoked.</footer>
+</main>
+<script type="module" src="./sample.js"></script>
+</body></html>

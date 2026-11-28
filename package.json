@@ -1,0 +1,9 @@
+{
+  "name":"groundshift",
+  "version":"0.1.0",
+  "private":true,
+  "type":"module",
+  "scripts":{"build":"node scripts/build.mjs","start":"python3 -m http.server 4182 --bind 127.0.0.1 --directory dist","test":"node --test tests/*.test.mjs"},
+  "dependencies":{"firebase":"13.4.0"},
+  "devDependencies":{"esbuild":"0.28.2"}
+}
